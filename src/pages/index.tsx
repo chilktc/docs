@@ -14,24 +14,24 @@ function HomepageHeader() {
     <header className={clsx("hero", styles.heroBanner)}>
       <div className="container">
         <img
-          src="img/bloom_logo_icon.png"
+          src="img/app_icon_bloom.png"
           alt="Bloom Logo"
           style={{width: "120px", marginBottom: "20px"}}
         />
         <Heading as="h1" className="hero__title">
           {siteConfig.title}
         </Heading>
-        <p className="hero__subtitle" style={{fontWeight: "bold", fontSize: "1.5rem"}}>
+        <p
+          className="hero__subtitle"
+          style={{fontWeight: "bold", fontSize: "1.5rem"}}
+        >
           {siteConfig.tagline}
         </p>
         <p className="hero__subtitle">
           고민을 성장으로 피워내는 리더십 심리 코칭 서비스
         </p>
         <div className={styles.buttons}>
-          <Link
-            className="button button--primary button--lg"
-            to="/docs/intro"
-          >
+          <Link className="button button--primary button--lg" to="/docs/intro">
             Bloom 시작하기
           </Link>
         </div>
