@@ -266,9 +266,9 @@ CREATE TABLE tracking_status (
 
 **관련 문서**
 
-- [AI 파트 아키텍처]({{https://www.notion.so/2f64c030c46e81799a67d53234ba5970}}) - LMS 전체 시스템
+- [AI 파트 아키텍처](https://www.notion.so/2f64c030c46e81799a67d53234ba5970) - LMS 전체 시스템
 - [AI 에이전트, MCP 자료](https://www.notion.so/2f64c030c46e81da8b05d4943c9c279f?pvs=21) - 에이전트 구성
-- [AI 안전 및 위험 감지]({{https://www.notion.so/2f64c030c46e818d9fece7ae54e0eb9d}}) - Safety Agent 연동
+- [AI 안전 및 위험 감지](https://www.notion.so/2f64c030c46e818d9fece7ae54e0eb9d) - Safety Agent 연동
 
 ---
 

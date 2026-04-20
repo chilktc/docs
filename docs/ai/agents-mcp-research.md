@@ -232,11 +232,11 @@ async_post → learning                (학습 이벤트)
 
 | ID 유형        | 형식                  | 범위                            |
 | -------------- | --------------------- | ------------------------------- |
-| session_id     | sess\_{uuid}          | 세션 전체                       |
-| correlation_id | corr\_{uuid}          | 동일 사용자 요청 내 모든 메시지 |
-| trace_id       | trace\_{uuid}         | 분산 추적 체인 전체             |
-| request_id     | req\_{uuid}           | 사용자 입력 1회 단위            |
-| message_id     | msg\_{descriptive_id} | 개별 메시지 고유                |
+| session_id     | `sess_{uuid}`          | 세션 전체                       |
+| correlation_id | `corr_{uuid}`          | 동일 사용자 요청 내 모든 메시지 |
+| trace_id       | `trace_{uuid}`         | 분산 추적 체인 전체             |
+| request_id     | `req_{uuid}`           | 사용자 입력 1회 단위            |
+| message_id     | `msg_{descriptive_id}` | 개별 메시지 고유                |
 
 ---
 

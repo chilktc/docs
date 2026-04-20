@@ -581,11 +581,11 @@ Batch Validator(TIER 3)는 state에 `is_crisis=true`가 포함된 경우 **LLM�
 
 **참고 문서:**
 
-- [AI 파트 아키텍처]({{https://www.notion.so/2f64c030c46e81799a67d53234ba5970}}) — v4.0 TIER 구조, CRISIS 선점 메커니즘
-- [AI 에이전트, MCP 자료]({{https://www.notion.so/2f64c030c46e81da8b05d4943c9c279f}}) — 메시지 프로토콜 v2.0, 에이전트 간 통신
-- [AI CoT/ToT/GoT 자료]({{https://www.notion.so/2f64c030c46e813487eddd28c2e6bbb9}}) — Reasoning Agent 추론 체계
-- [AI 개인화 자료]({{https://www.notion.so/2f64c030c46e8124afdee3331f99d32d}}) — Personalization Agent 톤 조정
-- [AI Neo4j & VectorDB 스키마 가이드]({{https://www.notion.so/3044c030c46e811ea77af04846196789}}) — 데이터 계층 설계
+- [AI 파트 아키텍처](https://www.notion.so/2f64c030c46e81799a67d53234ba5970) — v4.0 TIER 구조, CRISIS 선점 메커니즘
+- [AI 에이전트, MCP 자료](https://www.notion.so/2f64c030c46e81da8b05d4943c9c279f) — 메시지 프로토콜 v2.0, 에이전트 간 통신
+- [AI CoT/ToT/GoT 자료](https://www.notion.so/2f64c030c46e813487eddd28c2e6bbb9) — Reasoning Agent 추론 체계
+- [AI 개인화 자료](https://www.notion.so/2f64c030c46e8124afdee3331f99d32d) — Personalization Agent 톤 조정
+- [AI Neo4j & VectorDB 스키마 가이드](https://www.notion.so/3044c030c46e811ea77af04846196789) — 데이터 계층 설계
 
 ---
 
